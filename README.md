@@ -1,7 +1,9 @@
 # PRs
-Contains all the pr links in the order of date
 
-https://github.com/radis/radis/pull/844
-https://github.com/radis/radis/pull/853
-https://github.com/sympy/sympy/pull/28324
-https://github.com/sympy/sympy/pull/28364
+[![Radis](https://img.shields.io/badge/Radis-%23844-6f42c1?style=for-the-badge)](https://github.com/radis/radis/pull/844)
+
+[![Radis](https://img.shields.io/badge/Radis-%23853-6f42c1?style=for-the-badge)](https://github.com/radis/radis/pull/853)
+
+[![Sympy](https://img.shields.io/badge/Sympy-%2328324-28a745?style=for-the-badge)](https://github.com/sympy/sympy/pull/28324)
+
+[![Sympy](https://img.shields.io/badge/Sympy-%2328364-6f42c1?style=for-the-badge)](https://github.com/sympy/sympy/pull/28364)
