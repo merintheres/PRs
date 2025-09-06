@@ -7,3 +7,5 @@
 [![Sympy](https://img.shields.io/badge/Sympy-%2328324-28a745?style=for-the-badge)](https://github.com/sympy/sympy/pull/28324)
 
 [![Sympy](https://img.shields.io/badge/Sympy-%2328364-6f42c1?style=for-the-badge)](https://github.com/sympy/sympy/pull/28364)
+
+[![Sympy](https://img.shields.io/badge/Sympy-%2328383-6f42c1?style=for-the-badge)](https://github.com/sympy/sympy/pull/28383)
