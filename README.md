@@ -9,3 +9,7 @@
 [![Sympy](https://img.shields.io/badge/Sympy-%2328364-6f42c1?style=for-the-badge)](https://github.com/sympy/sympy/pull/28364)
 
 [![Sympy](https://img.shields.io/badge/Sympy-%2328383-6f42c1?style=for-the-badge)](https://github.com/sympy/sympy/pull/28383)
+
+[![Sympy](https://img.shields.io/badge/Sympy-%2328476-28a745?style=for-the-badge)](https://github.com/sympy/sympy/pull/28476)
+
+[![Sympy](https://img.shields.io/badge/Sympy-%2328484-28a745?style=for-the-badge)](https://github.com/sympy/sympy/pull/28484)
