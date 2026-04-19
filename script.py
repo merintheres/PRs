@@ -46,8 +46,8 @@ for pr in prs:
     else:
         color = "dc3545"  # Red as fallback
 
-    repo_label = quote(repo)
-    badge = f"[![{repo} #{number}](https://img.shields.io/badge/{repo_label}-%23{number}-{color}?style=for-the-badge)]({link}) {title}"
+    repo_encoded = quote(repo, safe='')
+    badge = f"[![#{number}](https://img.shields.io/badge/PR-%23{number}-{color}?style=for-the-badge)]({link}) {repo} - {title}"
 
     lines.append(badge)
 
