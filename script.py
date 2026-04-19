@@ -8,7 +8,12 @@ params = {
     "per_page": 100
 }
 
-prs = requests.get(url, params=params).json()["items"]
+res = requests.get(url)
+data = res.json()
+
+prs = data.get("items", [])
+
+prs.sort(key=lambda x: x["created_at"], reverse=True)
 
 lines = ["# PRs\n"]
 
@@ -17,12 +22,12 @@ for pr in prs:
     number = pr["number"]
     link = pr["html_url"]
 
-    pr_details = requests.get(pr["pull_request"]["url"]).json()
+    details = requests.get(pr["pull_request"]["url"]).json()
 
-    if pr_details["state"] == "open":
-        color = "28a745"
-    elif pr_details["merged_at"]:
+    if details.get("merged_at") is not None:
         color = "6c757d"
+    elif details.get("state") == "open":
+        color = "28a745"
     else:
         color = "6f42c1"
 
