@@ -1,5 +1,8 @@
 name: update prs
 
+permissions:
+  contents: write
+
 on:
   schedule:
     - cron: "0 0 * * *"
@@ -10,20 +13,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
+        with:
+          persist-credentials: true
+          fetch-depth: 0
 
-      - name: setup python
-        uses: actions/setup-python@v4
+      - uses: actions/setup-python@v4
         with:
           python-version: "3.x"
 
-      - name: install deps
-        run: pip install requests
+      - run: pip install requests
 
-      - name: generate readme
-        run: python script.py
+      - run: python script.py
 
-      - name: commit changes
-        run: |
+      - run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add README.md
