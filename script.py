@@ -8,10 +8,14 @@ params = {
     "per_page": 100
 }
 
-res = requests.get(url)
+res = requests.get(url, params=params)
 data = res.json()
 
 prs = data.get("items", [])
+
+if not prs:
+    print("no prs found, skipping write")
+    exit(0)
 
 prs.sort(key=lambda x: x["created_at"], reverse=True)
 
@@ -34,4 +38,15 @@ for pr in prs:
     badge = f"[![{repo}](https://img.shields.io/badge/{repo}-%23{number}-{color}?style=for-the-badge)]({link})"
     lines.append(badge)
 
-open("README.md", "w").write("\n\n".join(lines))
+with open("README.md", "r") as f:
+    content = f.read()
+
+start = content.find("# PRs")
+
+if start == -1:
+    new_content = content + "\n\n" + "\n\n".join(lines)
+else:
+    new_content = content[:start] + "\n\n".join(lines)
+
+with open("README.md", "w") as f:
+    f.write(new_content)
