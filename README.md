@@ -5,7 +5,7 @@
 
 [![#984](https://img.shields.io/badge/PR-%23984-6f42c1?style=for-the-badge)](https://github.com/radis/radis/pull/984) radis - Move profiler out of conditions
 
-[![#980](https://img.shields.io/badge/PR-%23980-28a745?style=for-the-badge)](https://github.com/radis/radis/pull/980) radis - Add warning for out-of-range wavenumber requests
+[![#980](https://img.shields.io/badge/PR-%23980-6f42c1?style=for-the-badge)](https://github.com/radis/radis/pull/980) radis - Add warning for out-of-range wavenumber requests
 
 [![#977](https://img.shields.io/badge/PR-%23977-6f42c1?style=for-the-badge)](https://github.com/radis/radis/pull/977) radis - Fix temporary database downloads being written to working directory
 
