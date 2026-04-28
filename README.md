@@ -3,8 +3,6 @@
 
 [![#32](https://img.shields.io/badge/PR-%2332-28a745?style=for-the-badge)](https://github.com/OpenAstronomy/gsoc-proposals/pull/32) gsoc-proposals - Radis: Lazy-loading backend integration (Merin Theres Jose)
 
-[![#984](https://img.shields.io/badge/PR-%23984-6f42c1?style=for-the-badge)](https://github.com/radis/radis/pull/984) radis - Move profiler out of conditions
-
 [![#980](https://img.shields.io/badge/PR-%23980-6f42c1?style=for-the-badge)](https://github.com/radis/radis/pull/980) radis - Add warning for out-of-range wavenumber requests
 
 [![#977](https://img.shields.io/badge/PR-%23977-6f42c1?style=for-the-badge)](https://github.com/radis/radis/pull/977) radis - Fix temporary database downloads being written to working directory
@@ -44,7 +42,3 @@
 [![#15](https://img.shields.io/badge/PR-%2315-dc3545?style=for-the-badge)](https://github.com/iiitl/git-practice-weekend-2025/pull/15) git-practice-weekend-2025 - added ssh key
 
 [![#7](https://img.shields.io/badge/PR-%237-6f42c1?style=for-the-badge)](https://github.com/arushi2702/E-cell-Dev-G2/pull/7) E-cell-Dev-G2 - added file
-
-[![#61](https://img.shields.io/badge/PR-%2361-6f42c1?style=for-the-badge)](https://github.com/0PrashantYadav0/FOSS_AXIOS/pull/61) FOSS_AXIOS - Added my portfolio files - LIT2024003
-
-[![#20](https://img.shields.io/badge/PR-%2320-dc3545?style=for-the-badge)](https://github.com/MrImmortal09/foss_axios/pull/20) foss_axios - Add assignment submission for Roll Number LIT2024003
