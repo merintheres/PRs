@@ -1,7 +1,7 @@
 # PRs
 
 
-[![#32](https://img.shields.io/badge/PR-%2332-28a745?style=for-the-badge)](https://github.com/OpenAstronomy/gsoc-proposals/pull/32) gsoc-proposals - Radis: Lazy-loading backend integration (Merin Theres Jose)
+[![#32](https://img.shields.io/badge/PR-%2332-6f42c1?style=for-the-badge)](https://github.com/OpenAstronomy/gsoc-proposals/pull/32) gsoc-proposals - Radis: Lazy-loading backend integration (Merin Theres Jose)
 
 [![#984](https://img.shields.io/badge/PR-%23984-6f42c1?style=for-the-badge)](https://github.com/radis/radis/pull/984) radis - Move profiler out of conditions
 
