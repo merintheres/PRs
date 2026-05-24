@@ -9,7 +9,7 @@
 
 [![#977](https://img.shields.io/badge/PR-%23977-6f42c1?style=for-the-badge)](https://github.com/radis/radis/pull/977) radis - Fix temporary database downloads being written to working directory
 
-[![#965](https://img.shields.io/badge/PR-%23965-6c757d?style=for-the-badge)](https://github.com/radis/radis/pull/965) radis - Implement LRU cache eviction for HITEMP CO2 chunk downloads
+[![#965](https://img.shields.io/badge/PR-%23965-dc3545?style=for-the-badge)](https://github.com/radis/radis/pull/965) radis - Implement LRU cache eviction for HITEMP CO2 chunk downloads
 
 [![#954](https://img.shields.io/badge/PR-%23954-6f42c1?style=for-the-badge)](https://github.com/radis/radis/pull/954) radis - Register partial HITEMP CO2 downloads in radis.json
 
