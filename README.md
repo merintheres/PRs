@@ -31,7 +31,7 @@
 
 [![#11](https://img.shields.io/badge/PR-%2311-6f42c1?style=for-the-badge)](https://github.com/Harshal809/local-voice-reporter1/pull/11) local-voice-reporter1 - Implement theme toggle with persistent light/dark mode support
 
-[![#38](https://img.shields.io/badge/PR-%2338-dc3545?style=for-the-badge)](https://github.com/DevSyncx/DevSync/pull/38) DevSync - Added Dark/Light Mode Toggle Using Global Theme Context
+[![#38](https://img.shields.io/badge/PR-%2338-dc3545?style=for-the-badge)](https://github.com/Annanyatiwary4/DevSyncx/pull/38) DevSyncx - Added Dark/Light Mode Toggle Using Global Theme Context
 
 [![#853](https://img.shields.io/badge/PR-%23853-6f42c1?style=for-the-badge)](https://github.com/radis/radis/pull/853) radis - Replace numpy.trapz with scipy.integrate.trapezoid (#846)
 
