@@ -27,7 +27,7 @@
 
 [![#28364](https://img.shields.io/badge/PR-%2328364-6f42c1?style=for-the-badge)](https://github.com/sympy/sympy/pull/28364) sympy - Remove docstring from SeriesBase._ith_point
 
-[![#28324](https://img.shields.io/badge/PR-%2328324-28a745?style=for-the-badge)](https://github.com/sympy/sympy/pull/28324) sympy - Add wrap_angle function in quaternion module and corresponding tests
+[![#28324](https://img.shields.io/badge/PR-%2328324-dc3545?style=for-the-badge)](https://github.com/sympy/sympy/pull/28324) sympy - Add wrap_angle function in quaternion module and corresponding tests
 
 [![#11](https://img.shields.io/badge/PR-%2311-6f42c1?style=for-the-badge)](https://github.com/Harshal809/local-voice-reporter1/pull/11) local-voice-reporter1 - Implement theme toggle with persistent light/dark mode support
 
